@@ -11,4 +11,5 @@ export const people: Person[] = [
   { id: "tuong", name: "Tường", dob: "2003-12-03" },
   { id: "luan", name: "Luân", dob: "2003-12-08" },
   { id: "hung", name: "Hưng", dob: "2003-05-23" },
+  { id: "long", name: "Long", dob: "2003-11-03" },
 ];
